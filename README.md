@@ -111,6 +111,7 @@ No PiUs detected in other spans.
 ## References
 
 - Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., ... & Fung, P. (2023). "Survey of Hallucination in Natural Language Generation." *SelfCheckGPT* methodology. [arXiv:2302.03620](https://arxiv.org/abs/2302.03620)
+- Into the Unknown: Self-Learning Large Language Models : https://arxiv.org/pdf/2402.09147
 - HuggingFace Transformers: https://github.com/huggingface/transformers
 - scikit-learn: https://scikit-learn.org/
 - PyTorch: https://pytorch.org/
